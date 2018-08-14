@@ -9,7 +9,7 @@ Lightweight Sites is a project at CERN that enables the quick setup of new sites
 * https://github.com/WLCG-Lightweight-Sites/wlcg_lightweight_site_wn_pbs/pull/5/commits/a303443adc9331d3e73ae7d95d01c5b5bbf8f78c
 
 ### TODO
-## Contributions to other SIMPLE Grid Project Repositories
-### Torque WN Level-2 Configurations
-### SIMPLE Grid YAML Compiler
+### Contributions to other SIMPLE Grid Project Repositories
+* [SIMPLE Grid YAML Compiler](https://github.com/WLCG-Lightweight-Sites/simple_grid_yaml_compiler/commits/master?author=tarang98)
+* [Torque WN Level-2 Configurations](https://github.com/WLCG-Lightweight-Sites/wlcg_lightweight_site_wn_pbs/pull/5/commits/a303443adc9331d3e73ae7d95d01c5b5bbf8f78c)
 ## Blogs

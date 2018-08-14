@@ -1,5 +1,6 @@
 ## Contributions to the Ansible Module
 ### Overview
+Lightweight Sites is a project at CERN that enables the quick setup of new sites on the grid. During GSoC, I contributed to this project by implementing an Ansible module that would perform level 1 configuration. In addition, I contributed to a helper package - SIMPLE Grid YAML Compiler - that would generate the level 1 specification document (YAML) to be used by the Ansible module. Lastly, I also contributed to an Ansible module for level 2 configuration which would replace YAIM configuration.
 
 ### Level-1 configuration Video
 ### List of Contributions

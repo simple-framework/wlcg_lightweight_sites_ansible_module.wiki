@@ -3,6 +3,7 @@
 Lightweight Sites is a project at CERN that enables the quick setup of new sites on the grid. During GSoC, I contributed to this project by implementing an Ansible module that would perform level 1 configuration. In addition, I contributed to a helper package - SIMPLE Grid YAML Compiler - that would generate the level 1 specification document (YAML) to be used by the Ansible module. Lastly, I also contributed to an Ansible module for level 2 configuration which would replace YAIM configuration.
 
 ### Level-1 configuration Video
+[![Level-1 configuration Video](http://img.youtube.com/vi/8nQiVRUNa6A/0.jpg)](http://www.youtube.com/watch?v=8nQiVRUNa6A)
 ### List of Contributions
 * https://github.com/WLCG-Lightweight-Sites/wlcg_lightweight_sites_ansible_module/pull/5
 * https://github.com/WLCG-Lightweight-Sites/simple_grid_yaml_compiler/commits/master?author=tarang98
